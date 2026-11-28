@@ -88,7 +88,7 @@ main{
 	grid-template-rows: auto 1fr;
 	border:1px solid var(--blue);
 	transition:all .3s ease-in-out;
-	/* transform: translatex(-200%); */
+	transform: translatex(-200%);
 animation:slide 2.5s linear 1s forwards;
 }
 .menu:hover{
@@ -137,7 +137,7 @@ animation: slide-down 2.5s linear 1s forwards;
 	margin-top: .2rem;
 }
 /* amimation  */
-/* @keyframes slide {
+@keyframes slide {
 	0%{
 			transform: translate(-100%);
 	}
@@ -152,7 +152,7 @@ animation: slide-down 2.5s linear 1s forwards;
 	100%{
 	transform: translateY(0);
 	}
-} */
+}
 /* footer  */
 footer{
 	border-top: 1px solid var(--blue);
